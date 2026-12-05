@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-05",
-  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@7ac997406bfcb68ea882d10d82c0c7122c8a3dc9/ost/",
+  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@961cb52d40b8acfb02742bd9c162417214552e62/ost/",
   "default_volume": 0.35,
   "fade_ms": 1000,
   "tracks": [
@@ -102,6 +102,17 @@
       "sha256": "4756f600fda16ae8e41411a6a23d102799f3e40579e680b21f047cca36d5cdba",
       "bytes": 1389273,
       "duration_s": 54.854,
+      "gain": 1.0
+    },
+    {
+      "id": "menus-a",
+      "mode": "menus",
+      "variant": "a",
+      "title": "The Merchants of Lunacia",
+      "file": "menus_the_merchants_of_lunacia.mp3",
+      "sha256": "778950a94b4459820f3f03ea822a8404728b01b9547e2b346d6d80bff6a5be38",
+      "bytes": 3522297,
+      "duration_s": 150.013,
       "gain": 1.0
     }
   ]
