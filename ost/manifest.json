@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "updated": "2026-12-04",
+  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@7731971e510983fd2abeee01728cbefadceca48b/ost/",
+  "default_volume": 0.35,
+  "fade_ms": 1000,
+  "tracks": [
+    {
+      "id": "home-a",
+      "mode": "home",
+      "variant": "a",
+      "title": "Welcome to Lunacia - Frontier Home",
+      "file": "home_welcome_to_lunacia_v2_a.mp3",
+      "sha256": "7207fe130d6574c8a3f7627a06f352eb854c810f1e527ee38ebafa37d2f11585",
+      "bytes": 2955185,
+      "duration_s": 147.692,
+      "gain": 1.0
+    },
+    {
+      "id": "home-b",
+      "mode": "home",
+      "variant": "b",
+      "title": "Welcome to Lunacia - Frontier Home",
+      "file": "home_welcome_to_lunacia_v2_b.mp3",
+      "sha256": "03f4aebedc0cf9bc5b8564c35b4627c06d162c50c6e97758a6688ede46f29a44",
+      "bytes": 2845993,
+      "duration_s": 142.222,
+      "gain": 1.0
+    },
+    {
+      "id": "arena-a",
+      "mode": "arena",
+      "variant": "a",
+      "title": "Into the Untamed - Wild Frontier",
+      "file": "arena_into_the_untamed_v2_a.mp3",
+      "sha256": "0d13ce6c3c2afa8866409564deeb124dad349c6d8bfb41d16ca0dd6319c9e6cd",
+      "bytes": 2794269,
+      "duration_s": 139.636,
+      "gain": 1.0
+    },
+    {
+      "id": "arena-b",
+      "mode": "arena",
+      "variant": "b",
+      "title": "Into the Untamed - Wild Frontier",
+      "file": "arena_into_the_untamed_v2_b.mp3",
+      "sha256": "b1afc2001dcc7137a80d3cd40b1bbffc7ce8512163b8a5b0507df505863f0fca",
+      "bytes": 2696048,
+      "duration_s": 134.737,
+      "gain": 1.0
+    },
+    {
+      "id": "historia-a",
+      "mode": "historia",
+      "variant": "a",
+      "title": "Secrets of Lunacia",
+      "file": "historia_secrets_of_lunacia_a.mp3",
+      "sha256": "4151a4f1ffee21072cd4feaaa189f02493b3c09ac53f524bc54fd23a9f0c83c0",
+      "bytes": 3013161,
+      "duration_s": 150.588,
+      "gain": 1.0
+    },
+    {
+      "id": "historia-b",
+      "mode": "historia",
+      "variant": "b",
+      "title": "Secrets of Lunacia",
+      "file": "historia_secrets_of_lunacia_b.mp3",
+      "sha256": "552aac2f28c1d5d1608a52da54fbf36071ab2562fa9030c0c36f09624fa1402a",
+      "bytes": 3073242,
+      "duration_s": 153.6,
+      "gain": 1.0
+    },
+    {
+      "id": "caos-a",
+      "mode": "caos",
+      "variant": "a",
+      "title": "Lunacian Duel - War Drums",
+      "file": "caos_lunacian_duel_war_drums_a.mp3",
+      "sha256": "e30a7992b52cbfd44edbd8576d0bd7b7be25f165ea3f7bcff7ea92f8c9d4a6e8",
+      "bytes": 2364809,
+      "duration_s": 118.154,
+      "gain": 1.0
+    },
+    {
+      "id": "caos-b",
+      "mode": "caos",
+      "variant": "b",
+      "title": "Lunacian Duel - War Drums",
+      "file": "caos_lunacian_duel_war_drums_b.mp3",
+      "sha256": "a401026647c3197d78e4b815df9330bb22ab3933592f99daa2e8c45b8722fcaf",
+      "bytes": 2260319,
+      "duration_s": 112.941,
+      "gain": 1.0
+    },
+    {
+      "id": "amistoso-a",
+      "mode": "amistoso",
+      "variant": "a",
+      "title": "Kindred Duel",
+      "file": "amistoso_kindred_duel_a.mp3",
+      "sha256": "9dec1bc1434fdec6a80003fd06471a8efa073300f17e712a3078e02364db55d2",
+      "bytes": 3073236,
+      "duration_s": 153.6,
+      "gain": 1.0
+    },
+    {
+      "id": "amistoso-b",
+      "mode": "amistoso",
+      "variant": "b",
+      "title": "Kindred Duel",
+      "file": "amistoso_kindred_duel_b.mp3",
+      "sha256": "8857df8262b69450e058b7572877cafea26c897748ad05cd3349cb07c5aeca7e",
+      "bytes": 2899783,
+      "duration_s": 144.906,
+      "gain": 1.0
+    }
+  ]
+}
