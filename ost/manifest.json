@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-05",
-  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@abd77c3f205818cd83dd2949fd227af001350ac7/ost/",
+  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@c5e6be34531d98320592b7a4b3d616b908894e1b/ost/",
   "default_volume": 0.35,
   "fade_ms": 1000,
   "tracks": [
@@ -58,6 +58,17 @@
       "sha256": "18a7537c8279d508993e89550cabb6e2602003e959f9d6824012b03f671cab2f",
       "bytes": 3616233,
       "duration_s": 149.934,
+      "gain": 1.0
+    },
+    {
+      "id": "victoria-a",
+      "mode": "victoria",
+      "variant": "a",
+      "title": "Victory of Lunacia",
+      "file": "victoria_victory_of_lunacia.mp3",
+      "sha256": "6f2653179b80f792287b6803c85ac9e589c7697668e8f179deadd802a73d5164",
+      "bytes": 1269753,
+      "duration_s": 54.894,
       "gain": 1.0
     }
   ]
