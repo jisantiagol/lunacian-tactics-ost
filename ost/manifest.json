@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-05",
-  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@e86c0103bf87fab47427b3f3392514e9b4d6ed63/ost/",
+  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@21e278c5833552f5353a6326a7fe894242998866/ost/",
   "default_volume": 0.35,
   "fade_ms": 1000,
   "tracks": [
@@ -79,6 +79,28 @@
       "file": "derrota_the_unlucky_jester.mp3",
       "sha256": "f82e68def7ff6e01c175324156939b7d6240b512c6159fc94a59dd2d2b0e048f",
       "bytes": 1298481,
+      "duration_s": 54.854,
+      "gain": 1.0
+    },
+    {
+      "id": "jefe-a",
+      "mode": "jefe",
+      "variant": "a",
+      "title": "Trial of the Ancients",
+      "file": "jefe_trial_of_the_ancients.mp3",
+      "sha256": "3abd74b7df91615961c8a6fa04ef8192f05dd1b107f3aecd9b9533dedf07cee6",
+      "bytes": 3441993,
+      "duration_s": 149.974,
+      "gain": 1.0
+    },
+    {
+      "id": "empate-a",
+      "mode": "empate",
+      "variant": "a",
+      "title": "Well, That Was Unexpected",
+      "file": "empate_well_that_was_unexpected.mp3",
+      "sha256": "4756f600fda16ae8e41411a6a23d102799f3e40579e680b21f047cca36d5cdba",
+      "bytes": 1389273,
       "duration_s": 54.854,
       "gain": 1.0
     }
