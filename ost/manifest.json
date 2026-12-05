@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-05",
-  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@2afb60c046378ec34545a0f961a0dc1f8a41b075/ost/",
+  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@abd77c3f205818cd83dd2949fd227af001350ac7/ost/",
   "default_volume": 0.35,
   "fade_ms": 1000,
   "tracks": [
@@ -21,21 +21,10 @@
       "mode": "arena",
       "variant": "a",
       "title": "Into the Untamed - Wild Frontier",
-      "file": "arena_into_the_untamed_v2_a.mp3",
-      "sha256": "0d13ce6c3c2afa8866409564deeb124dad349c6d8bfb41d16ca0dd6319c9e6cd",
-      "bytes": 2794269,
-      "duration_s": 139.636,
-      "gain": 1.0
-    },
-    {
-      "id": "arena-b",
-      "mode": "arena",
-      "variant": "b",
-      "title": "Into the Untamed - Wild Frontier",
-      "file": "arena_into_the_untamed_v2_b.mp3",
-      "sha256": "b1afc2001dcc7137a80d3cd40b1bbffc7ce8512163b8a5b0507df505863f0fca",
-      "bytes": 2696048,
-      "duration_s": 134.737,
+      "file": "arena_into_the_untamed_v2.mp3",
+      "sha256": "ca21b7ba3b3b0d8d099e0560c770129639ee7e7db3cd3c7f20350c366bb2e530",
+      "bytes": 3581721,
+      "duration_s": 149.934,
       "gain": 1.0
     },
     {
