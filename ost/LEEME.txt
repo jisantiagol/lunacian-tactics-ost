@@ -1,0 +1,22 @@
+LUNACIAN TACTICS — OST TEMPORADA 1
+Edición original alternativa, generada localmente el 4 de diciembre de 2026.
+
+10 archivos MP3 estéreo, 44.1 kHz, 160 kb/s, dos por ambiente.
+Son nuevas composiciones sintetizadas a partir de la dirección musical aprobada, no exportaciones ni reproducciones exactas de Suno. Todos los instrumentos y percusiones fueron generados matemáticamente, sin grabaciones externas.
+
+Home: Welcome to Lunacia / Frontier Home
+Arena: Into the Untamed / Wild Frontier
+Historia: Secrets of Lunacia
+Caos: Lunacian Duel / War Drums
+Amistoso: Kindred Duel
+
+INTEGRACIÓN
+1. Revisar las diez pistas y obtener aprobación creativa antes de sustituir el audio del juego.
+2. Verificar SHA-256, formato y duración según manifest.json.
+3. Conservar nombres; copiar a la ubicación de assets que use el repositorio. No usar Drive o Suno como hosting de reproducción.
+4. Home y menús: una pista continua. Arena, Historia, Caos y Amistoso: elegir A/B según el modo; no reiniciar por turno.
+5. Mantener una sola pista activa, volumen y mute persistentes, autoplay según interacción del usuario, efectos independientes. Transición suave al iniciar/salir de batalla.
+6. Verificar el loop en el motor real; el PCM fue preparado de forma cíclica, pero MP3 y el navegador pueden introducir una pausa.
+7. Respaldar, probar en preview, auditar escritorio/móvil, actualizar documento maestro y promover a producción solo tras aprobación y QA. No modificar reglas de batalla ni servidor.
+
+QA: los 10 MP3 se decodificaron completos, sin clipping digital ni datos no finitos. La escucha crítica y la validación del loop en dispositivos siguen pendientes. No se usaron grabaciones ni muestras externas ni se descargaron las pistas de Suno.
