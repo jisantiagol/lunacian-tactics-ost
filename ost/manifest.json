@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-05",
-  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@c5e6be34531d98320592b7a4b3d616b908894e1b/ost/",
+  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@e86c0103bf87fab47427b3f3392514e9b4d6ed63/ost/",
   "default_volume": 0.35,
   "fade_ms": 1000,
   "tracks": [
@@ -69,6 +69,17 @@
       "sha256": "6f2653179b80f792287b6803c85ac9e589c7697668e8f179deadd802a73d5164",
       "bytes": 1269753,
       "duration_s": 54.894,
+      "gain": 1.0
+    },
+    {
+      "id": "derrota-a",
+      "mode": "derrota",
+      "variant": "a",
+      "title": "The Unlucky Jester",
+      "file": "derrota_the_unlucky_jester.mp3",
+      "sha256": "f82e68def7ff6e01c175324156939b7d6240b512c6159fc94a59dd2d2b0e048f",
+      "bytes": 1298481,
+      "duration_s": 54.854,
       "gain": 1.0
     }
   ]
