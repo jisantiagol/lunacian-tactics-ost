@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
-  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@b618de2b0f38c30fba434ba8fad30c72ad2bbcb7/ost/",
+  "updated": "2026-12-05",
+  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@2afb60c046378ec34545a0f961a0dc1f8a41b075/ost/",
   "default_volume": 0.35,
   "fade_ms": 1000,
   "tracks": [
@@ -10,21 +10,10 @@
       "mode": "home",
       "variant": "a",
       "title": "Welcome to Lunacia - Frontier Home",
-      "file": "home_welcome_to_lunacia_v2_a.mp3",
-      "sha256": "7207fe130d6574c8a3f7627a06f352eb854c810f1e527ee38ebafa37d2f11585",
-      "bytes": 2955185,
-      "duration_s": 147.692,
-      "gain": 1.0
-    },
-    {
-      "id": "home-b",
-      "mode": "home",
-      "variant": "b",
-      "title": "Welcome to Lunacia - Frontier Home",
-      "file": "home_welcome_to_lunacia_v2_b.mp3",
-      "sha256": "03f4aebedc0cf9bc5b8564c35b4627c06d162c50c6e97758a6688ede46f29a44",
-      "bytes": 2845993,
-      "duration_s": 142.222,
+      "file": "home_welcome_to_lunacia_v2.mp3",
+      "sha256": "2f7ac43cd68956f19c3180fc14159dec88e7b8ab46317849f6a4f77808a90cc1",
+      "bytes": 3549225,
+      "duration_s": 149.854,
       "gain": 1.0
     },
     {
@@ -54,21 +43,10 @@
       "mode": "historia",
       "variant": "a",
       "title": "Secrets of Lunacia",
-      "file": "historia_secrets_of_lunacia_a.mp3",
-      "sha256": "4151a4f1ffee21072cd4feaaa189f02493b3c09ac53f524bc54fd23a9f0c83c0",
-      "bytes": 3013161,
-      "duration_s": 150.588,
-      "gain": 1.0
-    },
-    {
-      "id": "historia-b",
-      "mode": "historia",
-      "variant": "b",
-      "title": "Secrets of Lunacia",
-      "file": "historia_secrets_of_lunacia_b.mp3",
-      "sha256": "552aac2f28c1d5d1608a52da54fbf36071ab2562fa9030c0c36f09624fa1402a",
-      "bytes": 3073242,
-      "duration_s": 153.6,
+      "file": "historia_secrets_of_lunacia.mp3",
+      "sha256": "ccd8209afe142c1c8dadc51df113e15c31339e52471fa940cb45d16ce52b67b9",
+      "bytes": 3526785,
+      "duration_s": 149.974,
       "gain": 1.0
     },
     {
@@ -76,21 +54,10 @@
       "mode": "caos",
       "variant": "a",
       "title": "Lunacian Duel - War Drums",
-      "file": "caos_lunacian_duel_war_drums_a.mp3",
-      "sha256": "e30a7992b52cbfd44edbd8576d0bd7b7be25f165ea3f7bcff7ea92f8c9d4a6e8",
-      "bytes": 2364809,
-      "duration_s": 118.154,
-      "gain": 1.0
-    },
-    {
-      "id": "caos-b",
-      "mode": "caos",
-      "variant": "b",
-      "title": "Lunacian Duel - War Drums",
-      "file": "caos_lunacian_duel_war_drums_b.mp3",
-      "sha256": "a401026647c3197d78e4b815df9330bb22ab3933592f99daa2e8c45b8722fcaf",
-      "bytes": 2260319,
-      "duration_s": 112.941,
+      "file": "caos_lunacian_duel_war_drums.mp3",
+      "sha256": "275a7082d1d6b36a299062aed8bd51dc216cf90b5a7bce892d664ed82db2caa4",
+      "bytes": 3497385,
+      "duration_s": 149.454,
       "gain": 1.0
     },
     {
@@ -98,21 +65,10 @@
       "mode": "amistoso",
       "variant": "a",
       "title": "Kindred Duel",
-      "file": "amistoso_kindred_duel_a.mp3",
-      "sha256": "9dec1bc1434fdec6a80003fd06471a8efa073300f17e712a3078e02364db55d2",
-      "bytes": 3073236,
-      "duration_s": 153.6,
-      "gain": 1.0
-    },
-    {
-      "id": "amistoso-b",
-      "mode": "amistoso",
-      "variant": "b",
-      "title": "Kindred Duel",
-      "file": "amistoso_kindred_duel_b.mp3",
-      "sha256": "8857df8262b69450e058b7572877cafea26c897748ad05cd3349cb07c5aeca7e",
-      "bytes": 2899783,
-      "duration_s": 144.906,
+      "file": "amistoso_kindred_duel.mp3",
+      "sha256": "18a7537c8279d508993e89550cabb6e2602003e959f9d6824012b03f671cab2f",
+      "bytes": 3616233,
+      "duration_s": 149.934,
       "gain": 1.0
     }
   ]
