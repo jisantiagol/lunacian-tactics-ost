@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-05",
-  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@21e278c5833552f5353a6326a7fe894242998866/ost/",
+  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@7ac997406bfcb68ea882d10d82c0c7122c8a3dc9/ost/",
   "default_volume": 0.35,
   "fade_ms": 1000,
   "tracks": [
