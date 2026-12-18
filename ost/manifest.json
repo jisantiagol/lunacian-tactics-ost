@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-05",
-  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@961cb52d40b8acfb02742bd9c162417214552e62/ost/",
+  "updated": "2026-12-17",
+  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@b45c74371955a20f9518bbace011682fc35c32ca/ost/",
   "default_volume": 0.35,
   "fade_ms": 1000,
   "tracks": [
@@ -113,6 +113,17 @@
       "sha256": "778950a94b4459820f3f03ea822a8404728b01b9547e2b346d6d80bff6a5be38",
       "bytes": 3522297,
       "duration_s": 150.013,
+      "gain": 1.0
+    },
+    {
+      "id": "historia-mapa-a",
+      "mode": "historia_mapa",
+      "variant": "a",
+      "title": "Paths of Lunacia - Story Map",
+      "file": "historia_mapa_paths_of_lunacia.mp3",
+      "sha256": "fe0792f118f5dc0ad0c23f28aa224989922b81d04fccaeafc3fc7cc65259a3d2",
+      "bytes": 2877120,
+      "duration_s": 119.88,
       "gain": 1.0
     }
   ]
