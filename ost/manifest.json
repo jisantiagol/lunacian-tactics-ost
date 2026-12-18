@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-17",
-  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@b45c74371955a20f9518bbace011682fc35c32ca/ost/",
+  "base_url": "https://cdn.jsdelivr.net/gh/jisantiagol/lunacian-tactics-ost@ea9fc4fb8c5ece91fb6aac2747cdd39cec06e5a2/ost/",
   "default_volume": 0.35,
   "fade_ms": 1000,
   "tracks": [
@@ -9,11 +9,11 @@
       "id": "home-a",
       "mode": "home",
       "variant": "a",
-      "title": "Welcome to Lunacia - Frontier Home",
-      "file": "home_welcome_to_lunacia_v2.mp3",
-      "sha256": "2f7ac43cd68956f19c3180fc14159dec88e7b8ab46317849f6a4f77808a90cc1",
-      "bytes": 3549225,
-      "duration_s": 149.854,
+      "title": "Lunacia Awaits - Adventurous Idle V5",
+      "file": "home_lunacia_awaits_v5.mp3",
+      "sha256": "cd66d42a27c4f4cb085e716f32c6cb1c9f2e75d596efad486ce727c84e4308c1",
+      "bytes": 3591936,
+      "duration_s": 149.664,
       "gain": 1.0
     },
     {
